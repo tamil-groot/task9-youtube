@@ -1,0 +1,224 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    /* background-color: rgba(0, 0, 0, 0); */
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+}
+
+.h_nav {
+    height: 8vh;
+    display: grid;
+    grid-template-columns: 25% 45% 10% 20%;
+    /* border: 2px solid wheat; */
+    padding-top: 0.4rem;
+}
+
+.h_nav1 {
+    /* background-color: wheat; */
+    display: grid;
+    grid-template-columns: repeat(2, 20% 60%);
+    height: 7vh;
+
+}
+
+.menuicon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.youtybeicon {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    height: 7vh;
+
+}
+
+/* .h_nav1 img{
+    width: 2.5vw;
+    height: 5vh;
+} */
+
+#bx {
+    font-size: 2rem;
+}
+
+.h_nav2 {
+    /* background-color: gold; */
+    display: flex;
+    height: 7vh;
+    position: relative;
+}
+
+.searchbar {
+    /* width: 39vw;
+    height: 6.5vh;
+    border-radius: 2rem 0px 0px 2rem;
+    padding-left: 1rem;
+    background-color: black;
+    border: 1px solid rgb(66, 62, 62);
+    color: #FFFFFF;
+    padding: 10px 20px;
+    outline: none; */
+    /* position: relative;
+    font-size: large; */
+    width: 39vw;
+    height: 6.5vh;
+    padding: 10px 20px;
+    font-size: large;
+    border-radius: 2rem 0 0 2rem;
+    background-color: black;
+    border: 1px solid rgb(66,62,62);
+    color: white;
+    outline: none;
+    transition: padding 0.3s ease;
+}
+#serchicon2{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+
+    
+}
+.searchbar:focus + #serchicon2 {
+    opacity: 1;
+}
+.searchbar:focus {
+    padding-left: 40px;
+}
+.searchcontent{
+    width: 87%;
+    position: absolute;
+    transform: translateY(30%);
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 1rem;
+    padding: 1rem;
+    transition: all 0.3s ease;
+    opacity: 0;
+
+
+
+}
+.searchcontent a{
+    display: flex;
+    align-self: center;
+    text-decoration: none;
+    color: white;
+    /* line-height: 2.5rem; */
+    padding-bottom: 1rem;
+    pointer-events: none;
+
+}
+.searchcontent ul{
+        /* line-height: 2.5rem; */
+        list-style: none;
+
+
+}
+/* #searchicon1{
+    display: flex;
+    align-self: center;
+    padding-top: 5rem;
+} */
+
+/* .searchbar:focus + .searchcontent{
+    opacity: 1;
+} */
+ .searchbar:focus + #serchicon2 + .searchcontent {
+    opacity: 1;
+}
+.searchicon {
+    height: 6.5vh;
+    border-left: none;
+    width: 5vw;
+    border-radius: 0px 2rem 2rem 0px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-top: 1px solid rgb(66, 62, 62);
+    border-right: 1px solid rgb(66, 62, 62);
+    border-bottom: 1px solid rgb(66, 62, 62);
+    color: #FFFFFF;
+    cursor: pointer;
+
+}
+
+.searchbar:focus {
+    border-color: blue;
+}
+
+.h_nav3 {
+    /* background-color: green; */
+    height: 7vh;
+    /* position: relative; */
+
+
+}
+
+.mic {
+    height: 6.6vh;
+    border: none;
+    width: 3vw;
+    border-radius: 3rem;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+    cursor: pointer;
+    position: relative;
+}
+
+.content1 {
+    position: absolute;
+    color: white;
+    opacity: 0;
+    transform: translatex(-30%);
+    transform: translatey(930%);
+
+    color: rgb(230, 220, 220);
+    font-size: 14px;
+    transition: all 0.3s ease;
+    pointer-events: none;
+    background-color: rgba(155, 149, 149, 0.897);
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.mic:hover+.content1 {
+    opacity: 1;
+}
+.mic:hover{
+    background-color: rgb(66, 62, 62);
+}
+
+.h_nav4 {
+    background-color: darkgoldenrod;
+    height: 7vh;
+
+}
+
+.create {
+    /* height: 8vh; */
+    height: 6.6vh;
+
+    border: none;
+    /* width: 10vw; */
+    border-radius: 3rem;
+    background-color: rgba(255, 255, 255, 0.08);
+    /* border-top: 1px solid rgb(66, 62, 62);
+    border-right: 1px solid rgb(66, 62, 62);
+    border-bottom: 1px solid rgb(66, 62, 62); */
+    color: #FFFFFF;
+}
+
+.plus {
+    height: 6.6vh;
+
+}
